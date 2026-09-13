@@ -1,0 +1,43 @@
+[PROJECT]
+Target=Ejemplo 4.hex
+Processor_Text=PIC16F877
+CCSVerions=5.076
+Compiler=PCM
+CCSVersion=5.076
+[Target Data]
+FileList=Ejemplo 4.c
+[Directories]
+Include=
+[C:\Users\julio\OneDrive\Documentos\Fuentes Libro Garcia Breijo\Ejemplo 4\Ejemplo 4]
+Type=4
+[mru-list]
+1=Ejemplo 4.c
+
+[fileformats]
+forcecoff=0
+
+[ProjectLog]
+Days=1
+D1=31-05-2026
+D1_L=4
+D1_L1=[81699]Project Opened.
+D1_L2=[81709]Started Editing.
+D1_L3=[82009]Stopped Editing.
+TotalEdit=1
+TotalDebug=0
+D1_E=1
+D1_D=0
+D1_L4=[82395]Project Closed.
+
+[Opened Files]
+1=Ejemplo 4.c
+t1=52
+Count=1
+[Ejemplo 4.c]
+Type=4
+[Units]
+Count=1
+1=Ejemplo 4 (main)
+
+[defines]
+buildcount=1

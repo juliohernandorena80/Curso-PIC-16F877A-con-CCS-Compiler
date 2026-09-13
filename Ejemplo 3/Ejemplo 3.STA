@@ -1,0 +1,64 @@
+
+ROM used:   471/8192 (6%)
+            471/8192 (6%) including unused fragments
+
+            0.4 Average locations per line
+            3.9 Average locations per statement
+
+RAM used:   11/368 (3%) at main() level
+            23/368 (6%) worst case
+
+Stack used: 5 worst case (5 in main + 0 for interrupts)
+Stack size: 8
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   84    36  30  Ejemplo 3.c
+  601     0   0  ..\..\..\..\..\..\Program Files (x86)\PICC\Devices\16F876.h
+  456    84  70  ..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\lcd.c
+----- -----
+ 1141   120 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     21   4    1             @delay_ms1
+ Inline         3    596  5.9  lcd_read_byte
+0      6   1    0     59  4.2  lcd_read_nibble
+0     12   3    1    179  3.3  lcd_send_nibble
+0     64  14    3    460  4.7  lcd_send_byte
+0     62  13    6    814  7.2  lcd_init
+0     18   4    4    208  6.3  lcd_gotoxy
+0     44   9    1    354  4.7  lcd_putc
+ Inline         0     21  0.9  medir
+ Inline         0     21  0.9  calibrar
+ Inline         0     21  0.9  inicializar
+0     37   8    1    131  3.1  run_func
+0    103  22    3    785  7.2  MAIN
+0      3   1    0             @const663
+0     86  18    4             @PSTRINGC7_636
+0      5   1    0             @const668
+0      6   1    0             @const669
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               12
+    Statements              120
+    Comments                227
+    Volume (V)              5737
+    Difficulty (D)          48.9
+    Effort to implement (E) 280785
+    Time to implement (T)   4 hours, 20 minutes
+    Est Delivered Bugs (B)  1
+    Cyclomatic Complexity   17
+    Maintainability (MI)    123
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00003     4  0  
+00004-007FF   467  1577  
+00800-00FFF     0  2048  
+01000-017FF     0  2048  
+01800-01FFF     0  2048  
+
+
+

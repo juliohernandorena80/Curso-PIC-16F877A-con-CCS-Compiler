@@ -1,0 +1,13 @@
+#include <Ejemplo 6.h>
+
+void main()
+{
+
+	while(TRUE)
+	{
+
+
+		//TODO: User Code
+	}
+
+}

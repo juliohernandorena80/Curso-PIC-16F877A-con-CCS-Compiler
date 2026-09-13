@@ -1,0 +1,5 @@
+Compiling C:\Users\julio\OneDrive\Documentos\Fuentes Libro Garcia Breijo\Ejemplo 4\Ejemplo 4 on 31-may.-26 at 22:41
+>>> Warning 203 "Ejemplo 4.c" Line 29(1,1): Condition always TRUE
+      Memory usage:   ROM=22%      RAM=9% - 19%
+      0 Errors,  1 Warnings.
+Build Successful.

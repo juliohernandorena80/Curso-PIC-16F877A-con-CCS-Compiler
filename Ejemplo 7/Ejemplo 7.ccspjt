@@ -1,0 +1,52 @@
+[PROJECT]
+Target=Ejemplo 7.hex
+Processor_Text=PIC16F876
+CCSVerions=5.076
+Compiler=PCM
+CCSVersion=5.076
+[Target Data]
+FileList=Ejemplo 7.c
+[Directories]
+Include=
+[C:\Users\julio\OneDrive\Documentos\Fuentes Libro Garcia Breijo\Ejemplo 7\Ejemplo 7]
+Type=4
+[mru-list]
+1=Ejemplo 7.c
+
+[fileformats]
+forcecoff=0
+
+[ProjectLog]
+Days=1
+D1=06-06-2026
+D1_L=11
+D1_L1=[67679]Project Opened.
+D1_L2=[67707]Started Editing.
+D1_L3=[67836]Stopped Editing.
+TotalEdit=4
+TotalDebug=0
+D1_E=4
+D1_D=0
+D1_L4=[67836]Project Closed.
+D1_L5=[67864]Project Opened.
+D1_L6=[67875]Started Editing.
+D1_L7=[67894]Stopped Editing.
+D1_L8=[67894]Project Closed.
+D1_L9=[67947]Project Opened.
+D1_L10=[67954]Started Editing.
+D1_L11=[68266]Stopped Editing.
+
+[Opened Files]
+1=Ejemplo 7.c
+t1=1
+Count=1
+2=..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\kbd.c
+t2=1
+[Ejemplo 7.c]
+Type=4
+[Units]
+Count=1
+1=Ejemplo 7 (main)
+
+[defines]
+buildcount=1

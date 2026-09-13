@@ -1,0 +1,38 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=PIC16F876
+CCSVerions=5.076
+Compiler=PCM
+CCSVersion=5.076
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[C:\Users\julio\OneDrive\Documentos\Fuentes Libro Garcia Breijo\Ejemplo ADC\main]
+Type=4
+[mru-list]
+1=main.c
+
+[fileformats]
+forcecoff=0
+
+[ProjectLog]
+Days=1
+D1=08-09-2026
+D1_L=3
+D1_L1=[77608]Project Opened.
+D1_L2=[77615]Started Editing.
+D1_L3=[77929]Stopped Editing.
+
+[Opened Files]
+1=main.c
+t1=1
+Count=1
+[main.c]
+Type=4
+[Units]
+Count=1
+1=main (main)
+
+[defines]
+buildcount=1
